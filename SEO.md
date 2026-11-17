@@ -49,7 +49,7 @@ Following the comprehensive audit and technical implementation, all identified c
 ### 2.2 Schema.org JSON-LD Structured Data
 Located in [`src/components/seo/JsonLd.tsx`](file:///d:/personal/Aliraza324.github.io/src/components/seo/JsonLd.tsx):
 - ✅ **`NewsMediaOrganization` Schema**: Site logo, editorial contact points, corrections/ethics policies, and social links.
-- ✅ **`WebSite` Schema**: Google Sitelinks SearchAction (`/blog?q={search_term_string}`).
+- ✅ **`WebSite` Schema**: Clean Site and publisher schema (deprecated SearchAction removed to prevent bot crawl loops).
 - ✅ **`TechArticle` Schema**: Injected on every article with author bylines, word/reading durations, keywords, and section categories.
 - ✅ **`Person` Schema**: Injected on `/authors/[slug]` pages featuring author bio, social links, and `knowsAbout` fields.
 - ✅ **`BreadcrumbList` Schema**: Enhanced with current URL awareness so breadcrumb hierarchies never point back to root for the current page.

@@ -1,31 +1,58 @@
 User-agent: *
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 # Major Search Engines
 User-agent: Googlebot
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 User-agent: Bingbot
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 # OpenAI / ChatGPT Search & Browsing
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 User-agent: GPTBot
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 # AI Search & Retrieval Engines
 User-agent: PerplexityBot
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 User-agent: Applebot
 Allow: /
+Disallow: /*?*
+Disallow: /*?q=*
+Disallow: /*search_term_string*
 
 Sitemap: https://readora.me/sitemap.xml
