@@ -15,7 +15,7 @@ import { ArticleBody } from '@/components/article/ArticleBody';
 import { RelatedArticles } from '@/components/article/RelatedArticles';
 import { NewsletterBox } from '@/components/newsletter/NewsletterBox';
 import { InArticleAdSlot, SidebarAdSlot } from '@/components/ads/InArticleAdSlot';
-import { ArticleJsonLd, FaqJsonLd } from '@/components/seo/JsonLd';
+import { ArticleJsonLd, FaqJsonLd, VideoJsonLd } from '@/components/seo/JsonLd';
 import { Clock, Calendar, RefreshCw } from 'lucide-react';
 
 interface ArticlePageProps {
@@ -92,6 +92,7 @@ export default function ArticlePage({ params }: ArticlePageProps) {
     <article className="min-h-screen pb-16">
       <ArticleJsonLd article={article} />
       <FaqJsonLd faqs={article.faqs} />
+      <VideoJsonLd video={article.video} />
 
       {/* Breadcrumb Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">

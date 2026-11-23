@@ -18,6 +18,14 @@ export interface TocItem {
   level: number;
 }
 
+export interface VideoMetadata {
+  title: string;
+  description: string;
+  embedUrl: string;
+  thumbnailUrl: string;
+  uploadDate: string;
+}
+
 export interface Article {
   id: string;
   title: string;
@@ -43,6 +51,7 @@ export interface Article {
   featured?: boolean;
   trending?: boolean;
   editorsPick?: boolean;
+  video?: VideoMetadata;
 }
 
 export type Category = {

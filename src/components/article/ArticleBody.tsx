@@ -283,6 +283,37 @@ export const ArticleBody: React.FC<ArticleBodyProps> = ({ content }) => {
       continue;
     }
 
+    // Video Embed (YouTube, CBS News, etc.)
+    // Syntax: [video:https://... "Title" "Caption"]
+    const videoMatch = line.trim().match(/^\[video:(https?:\/\/[^\s"]+)(?:\s+"([^"]+)")?(?:\s+"([^"]+)")?\]$/);
+    if (videoMatch) {
+      if (inList) flushList(i);
+      const videoUrl = videoMatch[1];
+      const videoTitle = videoMatch[2] || 'Broadcast News Coverage';
+      const videoCaption = videoMatch[3] || '';
+      blocks.push(
+        <figure key={`video-${i}`} className="my-8 rounded-xl overflow-hidden border border-ink-border bg-paper-100 shadow-sm not-prose">
+          <div className="relative w-full aspect-video bg-black">
+            <iframe
+              src={videoUrl}
+              title={videoTitle}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              className="absolute inset-0 w-full h-full border-0"
+              loading="lazy"
+            />
+          </div>
+          {(videoTitle || videoCaption) && (
+            <figcaption className="p-3.5 bg-paper-50 border-t border-ink-borderLight text-xs font-sans text-ink-muted flex flex-col gap-0.5">
+              <span className="font-semibold text-ink-heading">{videoTitle}</span>
+              {videoCaption && <span className="text-ink-body">{videoCaption}</span>}
+            </figcaption>
+          )}
+        </figure>
+      );
+      continue;
+    }
+
     // Blockquote
     if (line.startsWith('> ')) {
       if (inList) flushList(i);

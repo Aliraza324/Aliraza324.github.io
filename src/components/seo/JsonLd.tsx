@@ -168,4 +168,33 @@ export const FaqJsonLd: React.FC<{ faqs?: FaqItem[] }> = ({ faqs }) => {
   );
 };
 
+export const VideoJsonLd: React.FC<{
+  video?: {
+    title: string;
+    description: string;
+    embedUrl: string;
+    thumbnailUrl: string;
+    uploadDate: string;
+  };
+}> = ({ video }) => {
+  if (!video) return null;
+
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: video.title,
+    description: video.description,
+    thumbnailUrl: [video.thumbnailUrl],
+    uploadDate: video.uploadDate,
+    embedUrl: video.embedUrl,
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+};
+
 
