@@ -47,7 +47,7 @@ export default function HomePage() {
             <span>Rigorous Technical Journalism • 2026 Edition</span>
           </div>
           <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-ink-heading leading-tight">
-            AI, Web Development &amp; Cybersecurity Insights
+            Artificial Intelligence, Web Development &amp; Cybersecurity Insights
           </h1>
           <p className="mt-4 text-base sm:text-lg text-ink-body font-sans leading-relaxed">
             Rigorous technical analysis and practical engineering guides on generative intelligence,

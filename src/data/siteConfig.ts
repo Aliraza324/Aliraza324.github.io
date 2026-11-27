@@ -34,9 +34,9 @@ export interface SiteConfig {
 export const siteConfig: SiteConfig = {
   name: 'Readora',
   shortName: 'Readora',
-  tagline: 'Practical AI, Web Dev & Cybersecurity Guides',
+  tagline: 'Artificial Intelligence, Web Development & Cybersecurity Guides',
   description:
-    "Practical guides on AI tools, Core Web Vitals, web dev, and cybersecurity. Explore Readora's 2026 technical analysis and tutorials.",
+    "Rigorous guides on Artificial Intelligence, Web Development, Core Web Vitals, and Cybersecurity. Explore Readora's 2026 technical research and tutorials.",
   url: 'https://readora.me',
   ogImage: 'https://readora.me/images/og-default.jpg',
   author: 'Readora Editorial Team',
