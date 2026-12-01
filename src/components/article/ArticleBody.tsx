@@ -283,6 +283,32 @@ export const ArticleBody: React.FC<ArticleBodyProps> = ({ content }) => {
       continue;
     }
 
+    // Image Embed: ![alt](src) or ![alt](src "caption")
+    const imgMatch = line.trim().match(/^!\[([^\]]*)\]\(([^\s")]+)(?:\s+"([^"]+)")?\)$/);
+    if (imgMatch) {
+      if (inList) flushList(i);
+      const imgAlt = imgMatch[1] || '';
+      const imgSrc = imgMatch[2];
+      const imgCaption = imgMatch[3] || '';
+      blocks.push(
+        <figure key={`img-${i}`} className="my-8 rounded-xl overflow-hidden border border-ink-border bg-paper-50 shadow-sm not-prose">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={imgSrc}
+            alt={imgAlt}
+            loading="lazy"
+            className="w-full h-auto block"
+          />
+          {(imgCaption || imgAlt) && (
+            <figcaption className="px-4 py-3 bg-paper-50 border-t border-ink-borderLight text-xs font-sans text-ink-muted leading-relaxed">
+              {imgCaption || imgAlt}
+            </figcaption>
+          )}
+        </figure>
+      );
+      continue;
+    }
+
     // Video Embed (YouTube, CBS News, etc.)
     // Syntax: [video:https://... "Title" "Caption"]
     const videoMatch = line.trim().match(/^\[video:(https?:\/\/[^\s"]+)(?:\s+"([^"]+)")?(?:\s+"([^"]+)")?\]$/);

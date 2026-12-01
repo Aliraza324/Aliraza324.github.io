@@ -65,7 +65,11 @@ export const ArticleJsonLd: React.FC<{ article: Article }> = ({ article }) => {
     },
     headline: article.title,
     description: article.seoDescription,
-    image: [article.featuredImage],
+    image: [
+      article.featuredImage.startsWith('http')
+        ? article.featuredImage
+        : `${siteConfig.url}${article.featuredImage}`,
+    ],
     datePublished: article.publishedAt,
     dateModified: article.updatedAt || article.publishedAt,
     author: {

@@ -10,6 +10,8 @@
 - [Digital Trends & Internet](https://readora.me/categories/digital-trends-and-internet): Evolving information discovery, algorithmic search shifts, and personal cybersecurity.
 
 ## Published Technical Articles & Field Guides
+- [IaaS vs PaaS vs SaaS Explained (2026): Real Examples, Real Prices, and How to Choose](https://readora.me/blog/iaas-vs-paas-vs-saas): Entry-level cloud pricing comparison ($6 DigitalOcean VPS vs $7 Render PaaS vs $7/user Google Workspace SaaS) and a 5-question selection flowchart.
+- [What Is Cloud Computing? A Complete Beginner’s Guide (2026)](https://readora.me/blog/what-is-cloud-computing-beginners-guide-2026): Core cloud service models, deployment architectures, real-world examples, and security fundamentals.
 - [How AI Tools Are Changing Everyday Digital Work in 2026](https://readora.me/blog/how-ai-tools-are-changing-everyday-digital-work-in-2026): Moving from chatbots to ambient autonomous multi-agent co-workers.
 - [Practical AI Skills Worth Learning in 2026](https://readora.me/blog/practical-ai-skills-worth-learning-in-2026): Architectural guidance on prompt design, cognitive workflows, and output verification.
 - [How to Build a Secure Online Presence](https://readora.me/blog/how-to-build-a-secure-online-presence): Hardware passkeys, zero-trust digital footprints, and domain registry locks.
