@@ -12,7 +12,7 @@ export const post15: Article = {
   tags: ['Cloud Computing', 'IaaS', 'PaaS', 'SaaS', 'Web Hosting'],
   author: authors[0], // Ali Raza (Founder & Lead Technical Editor)
   publishedAt: '2026-12-01T08:00:00Z',
-  updatedAt: '2026-12-01T08:00:00Z',
+  updatedAt: '2026-12-01T11:15:00Z',
   featuredImage: '/images/iaas-vs-paas-vs-saas-hero.jpg',
   imageAlt:
     'Minimalist isometric illustration comparing IaaS raw server hardware, PaaS managed application platforms, and SaaS browser software',
@@ -61,7 +61,7 @@ export const post15: Article = {
     { id: 'iaas-infrastructure-as-a-service', title: 'IaaS — Infrastructure as a Service', level: 2 },
     { id: 'paas-platform-as-a-service', title: 'PaaS — Platform as a Service', level: 2 },
     { id: 'saas-software-as-a-service', title: 'SaaS — Software as a Service', level: 2 },
-    { id: 'iaas-vs-paas-vs-saas-at-a-glance', title: 'IaaS vs PaaS vs SaaS at a Glance', level: 2 },
+    { id: 'the-difference-between-iaas-paas-and-saas-at-a-glance', title: 'The Difference Between IaaS, PaaS and SaaS at a Glance', level: 2 },
     { id: 'who-is-responsible-for-what', title: 'Who Is Responsible for What', level: 2 },
     { id: 'the-same-small-web-app-three-ways-real-prices', title: 'The Same Small Web App, Three Ways: Real Prices', level: 2 },
     { id: 'what-deploying-the-same-nextjs-app-actually-involves', title: 'What Deploying the Same Next.js App Actually Involves', level: 2 },
@@ -98,13 +98,18 @@ export const post15: Article = {
         'Yes — most organisations do. A typical small team uses SaaS for email and documents, a PaaS for its own product, and one IaaS server for a specialised task. The models are layers you combine, not a single choice made once.',
     },
     {
+      question: 'What are the three types of cloud service models?',
+      answer:
+        'IaaS, PaaS and SaaS. They differ in how much you manage yourself: IaaS gives you raw infrastructure to configure, PaaS gives you a platform to run your code on, and SaaS gives you finished software to simply use. A fourth model, FaaS (serverless functions), is sometimes counted alongside them.',
+    },
+    {
       question: 'Which is best for a small business?',
       answer:
         'SaaS for standard needs (email, documents, accounting, storefront), because there is nothing to maintain. If the business needs its own app or custom website, PaaS is usually the right home for it. IaaS makes sense only with technical staff and a specific reason to control the server.',
     },
   ],
   content: `
-Every cloud guide introduces these three abbreviations — usually with a pizza analogy. The analogies leave out the two things that actually decide the choice: what each option costs per month, and who does the work of keeping it running. This guide covers both, building on our [beginner's guide to cloud computing](/blog/what-is-cloud-computing-beginners-guide-2026), with real entry-level prices checked on the providers' own pricing pages.
+Every cloud guide introduces these three abbreviations — usually with a pizza analogy. The analogies leave out the two things that actually decide the choice: what each option costs per month, and who does the work of keeping it running. This guide covers both, building on our [beginner's guide to cloud computing](/blog/what-is-cloud-computing-beginners-guide-2026), with real entry-level prices checked on the providers' own pricing pages. Together, Infrastructure as a Service (IaaS), Platform as a Service (PaaS) and Software as a Service (SaaS) are the three main cloud service models — and choosing between them is really choosing how much of the work you hand to someone else.
 
 **Short answer:** IaaS rents you raw computing — virtual servers, storage and networking — and you manage everything above the hardware. PaaS rents you a ready platform: you bring your code, the provider runs it. SaaS rents you finished software: you open a browser and use it. Control goes down from IaaS to SaaS; so does your workload. For a small app, starting prices sit within a dollar or two of each other — what really differs is your time.
 
@@ -116,7 +121,7 @@ Every cloud guide introduces these three abbreviations — usually with a pizza 
 
 **What you manage vs what the provider manages.** The provider manages hardware, data centre and virtualisation. You manage everything else: operating system, patches, runtime, app, data, firewall, backups.
 
-**Examples.** Amazon EC2, Microsoft Azure Virtual Machines, Google Compute Engine, and simpler developer-focused options such as DigitalOcean Droplets and Hetzner Cloud.
+**Examples of IaaS** include Amazon EC2, Microsoft Azure Virtual Machines, Google Compute Engine, and simpler developer-focused options such as DigitalOcean Droplets and Hetzner Cloud.
 
 **Benefits.** Maximum control — any operating system, any stack, any configuration — plus usually the cheapest raw compute per unit of RAM and CPU, with no vendor lock-in.
 
@@ -132,7 +137,7 @@ Every cloud guide introduces these three abbreviations — usually with a pizza 
 
 **What you manage vs what the provider manages.** The provider manages hardware, operating system, patches, runtime updates, scaling and usually the deploy pipeline. You manage your code, configuration and data.
 
-**Examples.** Render, Heroku, Google App Engine, Azure App Service, and platforms like Vercel and Netlify for frontend workloads.
+**Examples of PaaS** include Render, Heroku, Google App Engine, Azure App Service, and platforms like Vercel and Netlify for frontend workloads.
 
 **Benefits.** Speed. Code on a laptop becomes a live URL in minutes, with no server administration. The maintenance that eats hours on IaaS — patching, certificates, restart policies — simply disappears.
 
@@ -148,7 +153,7 @@ Every cloud guide introduces these three abbreviations — usually with a pizza 
 
 **What you manage vs what the provider manages.** The provider manages everything technical. You manage accounts, permissions and settings — and your data, which stays your responsibility even on their servers.
 
-**Examples.** Google Workspace (Gmail, Docs, Drive), Microsoft 365, Salesforce, Slack, Dropbox, Shopify, ChatGPT.
+**Examples of SaaS** include Google Workspace (Gmail, Docs, Drive), Microsoft 365, Salesforce, Slack, Dropbox, Shopify and ChatGPT.
 
 **Benefits.** Zero operational work, an instant start, predictable per-user costs, automatic updates, and access from any device with a browser.
 
@@ -158,7 +163,7 @@ Every cloud guide introduces these three abbreviations — usually with a pizza 
 
 ---
 
-## IaaS vs PaaS vs SaaS at a Glance
+## The Difference Between IaaS, PaaS and SaaS at a Glance
 
 | Dimension | IaaS | PaaS | SaaS |
 | :--- | :--- | :--- | :--- |
@@ -240,7 +245,7 @@ Everything on the first list between "create the server" and "the app is live" �
 
 **Containers** (Docker, Kubernetes) package an app so it runs identically anywhere, across the models: run them on your own IaaS servers, or hand them to a platform. Google Cloud Run and AWS Fargate run your containers with no servers to manage — PaaS-like, though you supply more than raw code.
 
-**Serverless / functions** (AWS Lambda, Google Cloud Functions) go one step further: you upload individual functions, the provider runs them only when called, and billing is per request — no server to size. It suits spiky, event-driven work (image processing, webhooks, scheduled jobs) and is a poor fit for steady workloads, where per-request billing adds up.
+**Serverless / functions** (AWS Lambda, Google Cloud Functions) — often called Function as a Service (FaaS), the fourth cloud service model — go one step further: you upload individual functions, the provider runs them only when called, and billing is per request — no server to size. It suits spiky, event-driven work (image processing, webhooks, scheduled jobs) and is a poor fit for steady workloads, where per-request billing adds up.
 
 **The rule:** the more managed the model, the less you can customise — and the less there is to break at 2 a.m.
 
@@ -286,6 +291,9 @@ The provider secures the layers they manage: hardware in all three models, plus 
 
 ### Can you use more than one at once?
 Yes — most organisations do. A typical small team uses SaaS for email and documents, a PaaS for its own product, and one IaaS server for a specialised task. The models are layers you combine, not a single choice made once.
+
+### What are the three types of cloud service models?
+IaaS, PaaS and SaaS. They differ in how much you manage yourself: IaaS gives you raw infrastructure to configure, PaaS gives you a platform to run your code on, and SaaS gives you finished software to simply use. A fourth model, FaaS (serverless functions), is sometimes counted alongside them.
 
 ### Which is best for a small business?
 SaaS for standard needs (email, documents, accounting, storefront), because there is nothing to maintain. If the business needs its own app or custom website, PaaS is usually the right home for it. IaaS makes sense only with technical staff and a specific reason to control the server.
