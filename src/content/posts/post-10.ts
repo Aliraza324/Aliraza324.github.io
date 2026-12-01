@@ -13,7 +13,7 @@ export const post10: Article = {
   author: authors[0], // Ali Raza
   publishedAt: '2026-10-30T08:30:00Z',
   updatedAt: '2026-11-01T11:00:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'Digital globe with interconnected light nodes representing semantic content discovery networks',
   readingTime: 9,
   seoTitle: 'How Search & Content Discovery Evolve in 2026 | Readora',

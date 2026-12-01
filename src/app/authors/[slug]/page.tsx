@@ -7,7 +7,6 @@ import { getPostsByAuthor } from '@/content/posts';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { ArticleCard } from '@/components/blog/ArticleCard';
 import { PersonJsonLd } from '@/components/seo/JsonLd';
-import { siteConfig } from '@/data/siteConfig';
 import { Twitter, Github, Linkedin, BookOpen, Sparkles } from 'lucide-react';
 
 interface AuthorPageProps {
@@ -29,10 +28,6 @@ export async function generateMetadata({ params }: AuthorPageProps): Promise<Met
     return { title: 'Author Not Found' };
   }
 
-  const avatarUrl = author.avatar.startsWith('http')
-    ? author.avatar
-    : `${siteConfig.url}${author.avatar}`;
-
   return {
     title: `${author.name} — ${author.role}`,
     description: author.bio,
@@ -51,18 +46,18 @@ export async function generateMetadata({ params }: AuthorPageProps): Promise<Met
       siteName: 'Readora',
       images: [
         {
-          url: avatarUrl,
-          width: 400,
-          height: 400,
-          alt: author.name,
+          url: 'https://readora.me/images/og-default.jpg',
+          width: 1200,
+          height: 630,
+          alt: `${author.name} — Readora`,
         },
       ],
     },
     twitter: {
-      card: 'summary',
+      card: 'summary_large_image',
       title: `${author.name} — Readora Editorial`,
       description: author.bio,
-      images: [avatarUrl],
+      images: ['https://readora.me/images/og-default.jpg'],
     },
   };
 }

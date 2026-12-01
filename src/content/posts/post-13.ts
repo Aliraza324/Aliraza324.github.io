@@ -13,7 +13,7 @@ export const post13: Article = {
   author: authors[0], // Ali Raza (Founder & Lead Technical Editor)
   publishedAt: '2026-11-17T10:00:00Z',
   updatedAt: '2026-11-17T10:00:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'Cloud computing explained with connected servers, computers, and digital devices',
   readingTime: 8,
   seoTitle: 'What Is Cloud Computing? Beginner’s Guide (2026) | Readora',

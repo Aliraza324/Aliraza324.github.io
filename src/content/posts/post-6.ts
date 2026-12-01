@@ -13,7 +13,7 @@ export const post6: Article = {
   author: authors[1], // Elena Vance
   publishedAt: '2026-10-11T10:30:00Z',
   updatedAt: '2026-10-12T13:45:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'A clean, minimalist wooden desk with a notebook, pen, and laptop embodying focused productivity',
   readingTime: 8,
   seoTitle: 'Digital Productivity Workflows That Save Time | Readora',

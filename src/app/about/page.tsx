@@ -53,7 +53,7 @@ export default function AboutPage() {
       {/* Featured Editorial Photography */}
       <div className="relative aspect-[16/9] rounded-xl overflow-hidden mb-12 border border-ink-border bg-paper-100 shadow-sm">
         <Image
-          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=70"
+          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&h=630&q=55"
           alt="Modern architectural editorial workspace emphasizing clarity and focus"
           fill
           priority

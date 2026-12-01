@@ -13,7 +13,7 @@ export const post8: Article = {
   author: authors[2], // Marcus Chen
   publishedAt: '2026-10-02T08:45:00Z',
   updatedAt: '2026-10-03T16:20:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'A modern financial dashboard depicting sustainable business metrics and steady organic growth',
   readingTime: 9,
   seoTitle: 'How to Build a Sustainable Online Business | Readora',

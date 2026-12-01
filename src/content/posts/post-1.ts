@@ -13,7 +13,7 @@ export const post1: Article = {
   author: authors[0], // Ali Raza
   publishedAt: '2026-11-06T09:00:00Z',
   updatedAt: '2026-11-08T14:30:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'Abstract geometric shapes reflecting modern machine intelligence and data flows',
   readingTime: 8,
   seoTitle: 'How AI Tools Are Changing Everyday Work in 2026 | Readora',

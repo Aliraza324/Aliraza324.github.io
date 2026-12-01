@@ -13,7 +13,7 @@ export const post11: Article = {
   author: authors[0], // Ali Raza
   publishedAt: '2026-11-09T08:00:00Z',
   updatedAt: '2026-11-09T08:00:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'Google Trends search interest charts displaying artificial intelligence query volume in the US',
   readingTime: 9,
   seoTitle: 'ChatGPT Search Trends in US (2026): Top Queries | Readora',

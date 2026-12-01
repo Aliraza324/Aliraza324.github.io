@@ -13,7 +13,7 @@ export const post12: Article = {
   author: authors[2], // Marcus Chen (Cybersecurity & Systems Analyst)
   publishedAt: '2026-11-09T09:00:00Z',
   updatedAt: '2026-11-09T09:00:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?fm=webp&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'Silicon semiconductor wafer representing Nvidia GPU compute microarchitecture',
   readingTime: 8,
   seoTitle: 'Inside Nvidia 500K+ Search Surge: NVDA Trends | Readora',

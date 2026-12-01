@@ -22,7 +22,7 @@ export const post14: Article = {
   author: authors[1], // Elena Vance (Senior Technology Essayist & Policy Analyst)
   publishedAt: '2026-11-23T10:00:00Z',
   updatedAt: '2026-11-23T10:00:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'U.S. Supreme Court facade representing federal DOJ authority and congressional oversight',
   readingTime: 9,
   seoTitle: 'U.S. Attorney Texas Warns Lawmakers | Readora',
@@ -38,7 +38,7 @@ export const post14: Article = {
     description:
       'CBS News Texas Political Reporter Jack Fink sits down with U.S. Attorney Aaron Reitz to discuss his preliminary inquiry into congressional oversight rhetoric and the resulting ethics pushback.',
     embedUrl: 'https://www.youtube-nocookie.com/embed/FwFhVv61hJc',
-    thumbnailUrl: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=70',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&h=630&q=55',
     uploadDate: '2026-11-22T18:00:00Z',
   },
   sources: [

@@ -91,7 +91,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
       <section>
         <div className="flex items-center justify-between pb-4 mb-8 border-b border-ink-border">
           <h2 className="font-serif font-bold text-xl text-ink-heading">
-            Published Dispatches
+            Published {category.name} Dispatches
           </h2>
           <div className="flex items-center gap-2 text-xs font-mono text-ink-muted">
             <BookOpen className="w-3.5 h-3.5" />

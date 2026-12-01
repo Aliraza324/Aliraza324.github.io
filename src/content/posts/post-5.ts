@@ -13,7 +13,7 @@ export const post5: Article = {
   author: authors[2], // Marcus Chen
   publishedAt: '2026-10-07T09:15:00Z',
   updatedAt: '2026-10-08T11:30:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?fm=webp&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'A collaborative small business workshop discussing strategic workflow planning',
   readingTime: 8,
   seoTitle: 'How Small Businesses Use AI in 2026 | Readora',

@@ -13,7 +13,7 @@ export const post3: Article = {
   author: authors[2], // Marcus Chen
   publishedAt: '2026-10-15T08:00:00Z',
   updatedAt: '2026-10-16T15:00:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=70',
+  featuredImage: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?fm=webp&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'A futuristic cyber defense server interface symbolizing personal security architecture',
   readingTime: 9,
   seoTitle: 'How to Build a Secure Online Presence in 2026 | Readora',
