@@ -12,7 +12,7 @@ export const post3: Article = {
   tags: ['Cybersecurity', 'Privacy', 'Passkeys', 'Digital Sovereignty', 'Identity'],
   author: authors[2], // Marcus Chen
   publishedAt: '2026-10-15T08:00:00Z',
-  updatedAt: '2026-10-16T15:00:00Z',
+  updatedAt: '2026-12-01T13:15:00Z',
   featuredImage: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?fm=webp&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'A futuristic cyber defense server interface symbolizing personal security architecture',
   readingTime: 9,
@@ -45,12 +45,13 @@ export const post3: Article = {
     },
   ],
   tableOfContents: [
-    { id: 'the-threat-landscape', title: 'The Threat Landscape of 2026: Why Passwords No Longer Suffice', level: 2 },
-    { id: 'passkeys-and-hardware-tokens', title: 'Implementing Cryptographic Passkeys and FIDO2 Tokens', level: 2 },
-    { id: 'tiered-identity-segmentation', title: 'Tiered Identity Segmentation: Containment Architecture', level: 2 },
-    { id: 'securing-your-custom-domain', title: 'Securing Your Custom Domain and DNS Records', level: 2 },
+    { id: 'start-here-4-step-beginner-digital-footprint-audit', title: 'Start Here: 4-Step Beginner Digital Footprint Audit', level: 2 },
+    { id: 'the-threat-landscape-of-2026-why-passwords-no-longer-suffice', title: 'The Threat Landscape of 2026: Why Passwords No Longer Suffice', level: 2 },
+    { id: 'how-to-set-up-passkeys-on-google-apple-microsoft-accounts', title: 'How to Set Up Passkeys on Google, Apple & Microsoft Accounts', level: 2 },
+    { id: 'tiered-identity-segmentation-containment-architecture', title: 'Tiered Identity Segmentation: Containment Architecture', level: 2 },
+    { id: 'securing-your-custom-domain-and-dns-records', title: 'Securing Your Custom Domain and DNS Records', level: 2 },
     { id: 'mitigating-scraping-and-synthetic-impersonation', title: 'Mitigating Scraping and Synthetic Impersonation', level: 2 },
-    { id: 'actionable-checklist', title: 'Actionable 30-Day Hardening Checklist', level: 2 },
+    { id: 'actionable-30-day-hardening-checklist', title: 'Actionable 30-Day Hardening Checklist', level: 2 },
     { id: 'frequently-asked-questions', title: 'Frequently Asked Questions', level: 2 },
   ],
   faqs: [
@@ -79,6 +80,17 @@ Here is how to design a modern, resilient, and compartmentalized digital footpri
 
 ---
 
+## Start Here: 4-Step Beginner Digital Footprint Audit
+
+If you are starting from scratch—before diving into hardware security keys or DNS records—run these four quick hygiene checks today (aligned with [EFF Surveillance Self-Defense](https://eff.org) guidance):
+
+1. **Google Yourself & Enable Alerts:** Search your full name, phone number, and primary email in an incognito browser tab, then set a Google Alert on your name so you notice unexpected public mentions early.
+2. **Claim & Lock Key Usernames:** Secure consistent handles on GitHub, LinkedIn, X, and personal domains so impersonators cannot squat on your brand, and set unused social profiles to private.
+3. **Audit Account Privacy & Breaches:** Review third-party OAuth app permissions inside Google/Microsoft/Apple settings, revoke stale integrations, and adopt a password manager.
+4. **Separate Public Contact from Root Logins:** Publish a dedicated contact email (such as a role inbox) instead of exposing the personal address tied to your bank or domain registrar.
+
+---
+
 ## The Threat Landscape of 2026: Why Passwords No Longer Suffice
 
 For three decades, internet security relied on shared secrets: passwords. We attempted to patch their systemic vulnerabilities through length requirements, special character rules, and SMS-based multi-factor authentication (MFA).
@@ -93,13 +105,17 @@ To achieve genuine resilience, we must replace shared secrets with **cryptograph
 
 ---
 
-## Implementing Cryptographic Passkeys and FIDO2 Tokens
+## How to Set Up Passkeys on Google, Apple & Microsoft Accounts
 
-The gold standard of personal authentication in 2026 is the FIDO2/WebAuthn standard, commercially known as **Passkeys**. 
+The gold standard of personal authentication under [NIST SP 800-63B](https://pages.nist.gov/800-63-3/sp800-63b.html) and the [FIDO Alliance](https://fidoalliance.org) is **Passkeys (FIDO2/WebAuthn)**, replacing shared passwords with phishing-resistant cryptographic key pairs:
 
-Unlike a password, a passkey consists of a cryptographic key pair:
+- **Google Account:** Open *Google Account → Security → How you sign in to Google → Passkeys and security keys → Create a passkey* and save it to your phone or hardware key.
+- **Apple ID:** On iOS/macOS, open *Settings → [Your Name] → Sign-In & Security*; iCloud Keychain automatically creates and syncs passkeys for supported apps via Face ID/Touch ID.
+- **Microsoft Account:** Go to *account.microsoft.com/security → Advanced security options → Add a new way to sign in or verify → Use your face, fingerprint, PIN, or security key*.
+
+Unlike a password, a passkey binds cryptographically to the exact website domain:
 - **Public Key:** Stored openly on the service’s authentication servers.
-- **Private Key:** Securely sealed inside the secure enclave of your physical device or hardware security token (such as a YubiKey).
+- **Private Key:** Securely sealed inside your device secure enclave or hardware token (such as a YubiKey).
 
 \`\`\`
 Authentication Flow:

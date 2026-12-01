@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" role="img" aria-labelledby="cloud-title cloud-desc">
+  <title id="cloud-title">Cloud Computing Architecture: NIST Service Models and Deployment Models</title>
+  <desc id="cloud-desc">Overview diagram showing NIST five essential characteristics feeding into IaaS, PaaS, and SaaS service models across Public, Private, and Hybrid cloud deployments.</desc>
+
+  <rect width="820" height="440" rx="14" fill="#FAF8F5" stroke="#E8E2D8" stroke-width="1.5" />
+
+  <!-- Header -->
+  <rect x="0" y="0" width="820" height="52" rx="14" fill="#F4EFE6" />
+  <rect x="0" y="36" width="820" height="16" fill="#F4EFE6" />
+  <line x1="0" y1="52" x2="820" y2="52" stroke="#E8E2D8" stroke-width="1" />
+  <text x="28" y="32" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#9A3412">
+    CLOUD COMPUTING ARCHITECTURE · NIST SP 800-145 FRAMEWORK
+  </text>
+
+  <!-- Top Strip: 5 NIST Essential Characteristics -->
+  <rect x="28" y="70" width="764" height="62" rx="10" fill="#FFFFFF" stroke="#D5C9B3" stroke-width="1.5" />
+  <text x="44" y="90" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#68645E">
+    5 NIST ESSENTIAL CHARACTERISTICS
+  </text>
+  <g font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#111112">
+    <rect x="44" y="99" width="136" height="24" rx="5" fill="#F4EFE6" />
+    <text x="112" y="115" text-anchor="middle">On-Demand Service</text>
+
+    <rect x="190" y="99" width="146" height="24" rx="5" fill="#F4EFE6" />
+    <text x="263" y="115" text-anchor="middle">Broad Network Access</text>
+
+    <rect x="346" y="99" width="132" height="24" rx="5" fill="#F4EFE6" />
+    <text x="412" y="115" text-anchor="middle">Resource Pooling</text>
+
+    <rect x="488" y="99" width="136" height="24" rx="5" fill="#F4EFE6" />
+    <text x="556" y="115" text-anchor="middle">Rapid Elasticity</text>
+
+    <rect x="634" y="99" width="142" height="24" rx="5" fill="#F4EFE6" />
+    <text x="705" y="115" text-anchor="middle">Measured Service</text>
+  </g>
+
+  <!-- Middle: 3 Service Models -->
+  <rect x="28" y="152" width="242" height="176" rx="10" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.5" />
+  <text x="46" y="180" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#1E3A8A">IaaS (Infrastructure)</text>
+  <text x="46" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#2D2B28">Rent VMs, storage &amp; networks.</text>
+  <text x="46" y="224" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1E3A8A">YOU MANAGE:</text>
+  <text x="46" y="242" font-family="system-ui, sans-serif" font-size="11.5" fill="#2D2B28">OS, runtime, app, security, data</text>
+  <rect x="46" y="280" width="206" height="32" rx="6" fill="#FFFFFF" stroke="#BFDBFE" />
+  <text x="149" y="300" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1E3A8A">AWS EC2 · Azure VM · Droplets</text>
+
+  <rect x="289" y="152" width="242" height="176" rx="10" fill="#FFF7ED" stroke="#9A3412" stroke-width="1.5" />
+  <text x="307" y="180" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#9A3412">PaaS (Platform)</text>
+  <text x="307" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#2D2B28">Push code; provider runs OS &amp; scaling.</text>
+  <text x="307" y="224" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#9A3412">YOU MANAGE:</text>
+  <text x="307" y="242" font-family="system-ui, sans-serif" font-size="11.5" fill="#2D2B28">Application code, config &amp; data</text>
+  <rect x="307" y="280" width="206" height="32" rx="6" fill="#FFFFFF" stroke="#FED7AA" />
+  <text x="410" y="300" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#9A3412">Render · Heroku · App Engine</text>
+
+  <rect x="550" y="152" width="242" height="176" rx="10" fill="#ECFDF5" stroke="#065F46" stroke-width="1.5" />
+  <text x="568" y="180" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#065F46">SaaS (Software)</text>
+  <text x="568" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#2D2B28">Finished apps delivered in browser.</text>
+  <text x="568" y="224" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#065F46">YOU MANAGE:</text>
+  <text x="568" y="242" font-family="system-ui, sans-serif" font-size="11.5" fill="#2D2B28">User accounts, permissions &amp; data</text>
+  <rect x="568" y="280" width="206" height="32" rx="6" fill="#FFFFFF" stroke="#A7F3D0" />
+  <text x="671" y="300" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#065F46">Google Workspace · M365 · Slack</text>
+
+  <!-- Bottom: Deployment Models -->
+  <rect x="28" y="346" width="764" height="72" rx="10" fill="#FFFFFF" stroke="#D5C9B3" stroke-width="1.5" />
+  <text x="44" y="366" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#68645E">
+    CLOUD DEPLOYMENT MODELS
+  </text>
+  <g font-family="system-ui, sans-serif" font-size="12">
+    <rect x="44" y="376" width="170" height="28" rx="6" fill="#111112" />
+    <text x="129" y="394" text-anchor="middle" font-weight="700" fill="#FAF8F5">Public Cloud</text>
+
+    <rect x="230" y="376" width="170" height="28" rx="6" fill="#2D2B28" />
+    <text x="315" y="394" text-anchor="middle" font-weight="700" fill="#FAF8F5">Private Cloud</text>
+
+    <rect x="416" y="376" width="170" height="28" rx="6" fill="#68645E" />
+    <text x="501" y="394" text-anchor="middle" font-weight="700" fill="#FAF8F5">Hybrid Cloud</text>
+
+    <rect x="602" y="376" width="174" height="28" rx="6" fill="#9A3412" />
+    <text x="689" y="394" text-anchor="middle" font-weight="700" fill="#FAF8F5">Multi-Cloud</text>
+  </g>
+</svg>

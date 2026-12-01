@@ -31,8 +31,8 @@ export const post14: Article = {
   canonicalUrl: 'https://readora.me/blog/us-attorney-texas-warns-democratic-lawmakers-trump-associates',
   status: 'published',
   featured: false,
-  trending: true,
-  editorsPick: true,
+  trending: false,
+  editorsPick: false,
   video: {
     title: 'CBS News Texas: U.S. Attorney Aaron Reitz Interview on Warning Letters to Lawmakers',
     description:
@@ -82,8 +82,8 @@ export const post14: Article = {
     { id: 'ethics-grievance-state-bar-of-texas-complaint-filed', title: 'Ethics Grievance: State Bar of Texas Complaint Filed', level: 2 },
     { id: 'comparing-prosecutorial-discretion-vs-congressional-authority', title: 'Comparing Prosecutorial Discretion vs. Congressional Authority', level: 2 },
     { id: 'what-comes-next-the-precedent-for-future-administrations', title: 'What Comes Next: The Precedent for Future Administrations', level: 2 },
-    { id: 'frequently-asked-questions-faqs', title: 'Frequently Asked Questions (FAQs)', level: 2 },
     { id: 'final-editorial-assessment', title: 'Final Editorial Assessment', level: 2 },
+    { id: 'frequently-asked-questions', title: 'Frequently Asked Questions', level: 2 },
   ],
   faqs: [
     {
@@ -239,25 +239,6 @@ Legal experts anticipate three key milestones in the coming months:
 1. **Department of Justice Clarification:** Attorney General leadership will face pressure to issue formal guidance on whether individual U.S. Attorneys may issue unilateral warning letters to federal legislators without Main Justice approval.
 2. **State Bar Disciplinary Review:** The State Bar of Texas will evaluate the Campaign for Accountability complaint to determine whether Reitz violated professional conduct rules regarding prosecutorial intimidation.
 3. **Senate Committee Hearings:** Once the new Congress convenes, Senate committees are poised to call Justice Department officials to testify regarding executive interference with Article I prerogatives, adhering to strict [editorial and transparent governance policies](/editorial-policy).
-
----
-
-## Frequently Asked Questions (FAQs)
-
-### Who is Aaron Reitz and what role does he hold?
-Aaron Reitz is the United States Attorney for the Southern District of Texas, appointed to lead federal prosecutions across forty-three counties in South Texas, including Houston, Galveston, and Laredo.
-
-### Why did the U.S. Attorney send letters to Elizabeth Warren and other Democrats?
-Reitz asserted that public statements by lawmakers vowing to investigate private associates and allies of President Donald Trump constituted potential conspiracies to violate First Amendment rights under federal civil rights laws.
-
-### What is 18 U.S.C. Section 241?
-Title 18, Section 241 is a federal criminal statute that outlaws conspiracies to injure, oppress, threaten, or intimidate any person in the free exercise of constitutional rights. It carries severe felony penalties.
-
-### Can a U.S. Attorney criminally prosecute a member of Congress for holding a hearing?
-Constitutional scholars and Supreme Court precedent overwhelmingly agree that Article I's Speech or Debate Clause prevents the executive branch from prosecuting lawmakers for legislative acts, including committee investigations and subpoenas.
-
-### What is the State Bar of Texas complaint about?
-The watchdog organization Campaign for Accountability filed a formal professional ethics grievance alleging that Reitz violated attorney conduct rules by issuing groundless threats of criminal prosecution to chill lawful congressional oversight.
 
 ---
 

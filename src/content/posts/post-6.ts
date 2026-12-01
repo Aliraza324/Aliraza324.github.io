@@ -12,7 +12,7 @@ export const post6: Article = {
   tags: ['Productivity', 'Deep Work', 'Knowledge Management', 'Asynchronous Work', 'Software Tools'],
   author: authors[1], // Elena Vance
   publishedAt: '2026-10-11T10:30:00Z',
-  updatedAt: '2026-10-12T13:45:00Z',
+  updatedAt: '2026-12-01T13:15:00Z',
   featuredImage: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&h=630&q=55',
   imageAlt: 'A clean, minimalist wooden desk with a notebook, pen, and laptop embodying focused productivity',
   readingTime: 8,
@@ -43,13 +43,21 @@ export const post6: Article = {
       publisher: 'CommonMark Working Group',
       year: 2025,
     },
+    {
+      title: 'Workplace Focus & Digital Distraction Telemetry',
+      url: 'https://www.rescuetime.com',
+      publisher: 'RescueTime',
+      year: 2025,
+    },
   ],
   tableOfContents: [
-    { id: 'the-exhaustion-of-reactive-work', title: 'The Exhaustion of Reactive Work: The Synchronous Trap', level: 2 },
-    { id: 'asynchronous-first-communication', title: 'Asynchronous-First Communication Protocols', level: 2 },
-    { id: 'local-markdown-knowledge-vaults', title: 'Why Plaintext Markdown Outlives Proprietary SaaS Vaults', level: 2 },
-    { id: 'batching-and-time-boxing', title: 'Cognitive Batching and Strict Time-Boxing', level: 2 },
-    { id: 'the-high-leverage-daily-routine', title: 'The High-Leverage Daily Operating Routine', level: 2 },
+    { id: 'the-exhaustion-of-reactive-work-the-synchronous-trap', title: 'The Exhaustion of Reactive Work: The Synchronous Trap', level: 2 },
+    { id: 'asynchronous-first-communication-protocols', title: 'Asynchronous-First Communication Protocols', level: 2 },
+    { id: 'tools-3-automation-recipes-zapier-shortcuts-git', title: 'Tools & 3 Automation Recipes (Zapier, Shortcuts & Git)', level: 2 },
+    { id: '3-copy-paste-productivity-templates', title: '3 Copy-Paste Productivity Templates', level: 2 },
+    { id: 'why-plaintext-markdown-outlives-proprietary-saas-vaults', title: 'Why Plaintext Markdown Outlives Proprietary SaaS Vaults', level: 2 },
+    { id: 'cognitive-batching-and-strict-time-boxing', title: 'Cognitive Batching and Strict Time-Boxing', level: 2 },
+    { id: 'the-high-leverage-daily-operating-routine', title: 'The High-Leverage Daily Operating Routine', level: 2 },
     { id: 'frequently-asked-questions', title: 'Frequently Asked Questions', level: 2 },
   ],
   faqs: [
@@ -70,7 +78,7 @@ export const post6: Article = {
     },
   ],
   content: `
-We live in an age characterized by an abundance of tools and a famine of sustained attention. The average digital knowledge worker checks Slack, Microsoft Teams, or email every six minutes, fragmenting their cognitive focus into disjointed shards.
+We live in an age characterized by an abundance of tools and a famine of sustained attention. Productivity telemetry tracked by [RescueTime](https://www.rescuetime.com) and workplace studies in [MIT Sloan Management Review](https://mit.edu) and the [Stanford Digital Economy Lab](https://www.stanford.edu) consistently show that frequent chat and email checks—often every few minutes—shatter deep focus into reactive fragments.
 
 Under such conditions, producing breakthrough intellectual or technical work is mathematically impossible. Achieving cognitive depth requires designing an intentional, protective operating environment.
 
@@ -109,6 +117,45 @@ Asynchronous Clarity:
 1. **Provide Complete Context:** Include all relevant URLs, error logs, and underlying business motives in the initial message.
 2. **State Clear Next Steps:** Specify explicitly what decision is required and who owns the execution.
 3. **Decouple Time:** Allow 24 hours for responses by default, removing the false urgency of the instant notification chime.
+
+---
+
+## Tools & 3 Automation Recipes (Zapier, Shortcuts & Git)
+
+Instead of manually shuffling links and status updates between apps, automate the repetitive glue work using lightweight tools (**Zapier**, **Make**, **IFTTT**, **Apple Shortcuts**, and **Obsidian**):
+
+1. **Client Form → Structured Triage (Zapier / Make):** Trigger on form submission → extract project scope and timeline → post a single formatted summary to your daily review channel rather than interrupting live chat per field.
+2. **Focus Block → Automatic Quiet Hours (Apple Shortcuts / Google Calendar):** Trigger when a "Deep Work" calendar event starts → enable OS Do Not Disturb, pause Slack notifications, and close social tabs automatically.
+3. **Research Link → Plaintext Inbox (IFTTT / Obsidian Web Clipper):** Clip articles directly as Markdown files into an \`/inbox/\` folder synced via Git or iCloud—zero manual copy-pasting during writing sprints.
+
+---
+
+## 3 Copy-Paste Productivity Templates
+
+### Template 1: Async Context Memo (Replaces a 30-Minute Meeting)
+\`\`\`markdown
+## Decision Needed: [Short Title]
+- **Owner:** @name | **Deadline:** [Date/Time]
+- **Context:** [2-3 sentences + link to issue/doc]
+- **Options Considered:** A) ... | B) ...
+- **Recommended Action:** Proceed with Option A unless objections by [Time].
+\`\`\`
+
+### Template 2: Daily 3-Priority Log
+\`\`\`markdown
+# Date: YYYY-MM-DD
+1. [Primary Deep-Work Deliverable — 90+ min block]
+2. [Secondary Engineering/Editorial Task]
+3. [Admin/Inbox Batch Item]
+- **Blocker / Defer to Tomorrow:** ...
+\`\`\`
+
+### Template 3: Weekly Friday Shutdown Checklist
+\`\`\`markdown
+- [ ] Zero unread critical client messages
+- [ ] All weekly notes tagged and filed in Markdown vault
+- [ ] Next Monday's top 3 tasks scheduled on calendar
+\`\`\`
 
 ---
 

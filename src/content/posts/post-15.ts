@@ -67,8 +67,8 @@ export const post15: Article = {
     { id: 'where-do-serverless-and-containers-fit', title: 'Where Do Serverless and Containers Fit?', level: 2 },
     { id: 'how-to-choose-a-5-question-decision-flow', title: 'How to Choose: A 5-Question Decision Flow', level: 2 },
     { id: 'which-is-best-for-a-small-business-a-startup-or-a-developer', title: 'Which Is Best for a Small Business, a Startup, or a Developer?', level: 2 },
-    { id: 'frequently-asked-questions-faqs', title: 'Frequently Asked Questions (FAQs)', level: 2 },
     { id: 'conclusion', title: 'Conclusion', level: 2 },
+    { id: 'frequently-asked-questions', title: 'Frequently Asked Questions', level: 2 },
   ],
   faqs: [
     {
@@ -271,31 +271,6 @@ Answer in order; stop at the first clear yes.
 - **Developer.** Learn on IaaS, ship on PaaS. Running one small VM teaches Linux, networking and deployment in a way no dashboard will — but learn on a side project, not on the production app clients depend on.
 
 In practice, most real setups are a mix of all three. That is normal, not indecision.
-
----
-
-## Frequently Asked Questions (FAQs)
-
-### What is the main difference between IaaS, PaaS and SaaS?
-How much of the stack you manage. IaaS: you manage everything above the hardware. PaaS: you bring only code and data. SaaS: you manage nothing technical — you just use finished software.
-
-### Which is cheapest?
-IaaS, on sticker price: a small virtual server starts around $4–6/month. But it costs your time for setup, patching and backups. A PaaS instance is only about $1/month more at small scale (Render Starter, $7/month), and SaaS pricing ($7/user/month for Google Workspace Starter) replaces the app entirely rather than hosting yours.
-
-### What are examples of each?
-IaaS: Amazon EC2, Azure Virtual Machines, DigitalOcean Droplets. PaaS: Render, Heroku, Google App Engine. SaaS: Google Workspace, Microsoft 365, Salesforce, ChatGPT.
-
-### Who manages security in each model?
-The provider secures the layers they manage: hardware in all three models, plus the operating system on PaaS and SaaS, plus the application itself on SaaS. You always remain responsible for your data, accounts, passwords and access settings — and on IaaS, for patching the operating system and everything you install.
-
-### Can you use more than one at once?
-Yes — most organisations do. A typical small team uses SaaS for email and documents, a PaaS for its own product, and one IaaS server for a specialised task. The models are layers you combine, not a single choice made once.
-
-### What are the three types of cloud service models?
-IaaS, PaaS and SaaS. They differ in how much you manage yourself: IaaS gives you raw infrastructure to configure, PaaS gives you a platform to run your code on, and SaaS gives you finished software to simply use. A fourth model, FaaS (serverless functions), is sometimes counted alongside them.
-
-### Which is best for a small business?
-SaaS for standard needs (email, documents, accounting, storefront), because there is nothing to maintain. If the business needs its own app or custom website, PaaS is usually the right home for it. IaaS makes sense only with technical staff and a specific reason to control the server.
 
 ---
 

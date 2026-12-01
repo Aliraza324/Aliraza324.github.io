@@ -13,9 +13,9 @@ export const FaqSection: React.FC<{ faqs?: FaqItem[] }> = ({ faqs }) => {
     <section id="frequently-asked-questions" className="my-10">
       <div className="flex items-center gap-2 pb-3 mb-6 border-b border-ink-border">
         <HelpCircle className="w-5 h-5 text-editorial-accent" />
-        <h3 className="font-serif font-bold text-2xl text-ink-heading">
+        <h2 className="font-serif font-bold text-2xl text-ink-heading">
           Frequently Asked Questions
-        </h3>
+        </h2>
       </div>
 
       <div className="space-y-3">
