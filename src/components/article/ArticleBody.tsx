@@ -296,6 +296,9 @@ export const ArticleBody: React.FC<ArticleBodyProps> = ({ content }) => {
           <img
             src={imgSrc}
             alt={imgAlt}
+            title={imgAlt}
+            width={820}
+            height={460}
             loading="lazy"
             className="w-full h-auto block"
           />

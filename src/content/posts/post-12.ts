@@ -13,8 +13,8 @@ export const post12: Article = {
   author: authors[2], // Marcus Chen (Cybersecurity & Systems Analyst)
   publishedAt: '2026-11-09T09:00:00Z',
   updatedAt: '2026-11-09T09:00:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80',
-  imageAlt: 'High-tech silicon semiconductor wafer symbolizing Nvidia microarchitecture and modern GPU compute hardware',
+  featuredImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70',
+  imageAlt: 'Silicon semiconductor wafer representing Nvidia GPU compute microarchitecture',
   readingTime: 8,
   seoTitle: 'Inside Nvidia 500K+ Search Surge: NVDA Trends | Readora',
   seoDescription:
@@ -33,7 +33,7 @@ export const post12: Article = {
     },
     {
       title: 'Nvidia Corporation Official Investor Relations & Executive Governance',
-      url: 'https://www.nvidia.com',
+      url: 'https://www.nvidia.com/en-us/',
       publisher: 'Nvidia Newsroom',
       year: 2026,
     },
@@ -117,7 +117,7 @@ To provide clarity amidst algorithmic noise, here are the verified biographical 
 - **Marital Status:** Jensen Huang has been married to **Lori Mills Huang** for over thirty-five years. The couple met as undergraduate engineering lab partners at Oregon State University in the early 1980s.
 - **Family:** The Huangs have two adult children: **Spencer Huang** and **Madison Huang**. Spencer previously established a cocktail lounge in Taipei before joining Nvidia's product marketing group, while Madison works in culinary and corporate operations.
 - **Espionage Allegations:** Accusations characterizing Jensen Huang or related associates as a *"chinese spy"* or *"honeypot"* target are baseless conspiracy theories with zero substantiation in SEC filings, government regulatory disclosures, or reputable newsrooms.
-- **Official Statements:** Official corporate communications from Nvidia are published exclusively through the [Nvidia Newsroom](https://www.nvidia.com) and SEC Form 8-K filings. No statements were issued regarding internet gossip, adhering to standard Fortune 50 corporate governance policies.
+- **Official Statements:** Official corporate communications from Nvidia are published exclusively through the [Nvidia Newsroom](https://nvidianews.nvidia.com/) and SEC Form 8-K filings. No statements were issued regarding internet gossip, adhering to standard Fortune 50 corporate governance policies.
 
 ---
 
@@ -142,7 +142,7 @@ This 500,000-query episode provides crucial lessons for internet users, financia
 
 ### 1. Always Verify Primary Domain Sources
 Never accept trending query suggestions as factual evidence. Search engines mirror human curiosity, not journalistic verification. When investigating executive news, rely on verified primary sources:
-- Official investor relations portals ([Nvidia Investor Relations](https://www.nvidia.com))
+- Official investor relations portals ([Nvidia Investor Relations](https://www.nvidia.com/en-us/))
 - The SEC EDGAR database
 - Verified technical journals operating under strict [editorial and fact-checking policies](/editorial-policy)
 
@@ -162,7 +162,7 @@ A confluence of high market interest in NVDA stock movements and a viral social 
 Lori Mills Huang is Jensen Huang's wife. They met while studying electrical engineering at Oregon State University and have been married for over three decades, actively leading the Jen-Hsun & Lori Huang Foundation for educational and medical philanthropy.
 
 ### Where can I verify official Nvidia corporate announcements?
-All verified corporate news, executive appointments, earnings calls, and financial reports are hosted exclusively at [nvidianews.nvidia.com](https://www.nvidia.com).
+All verified corporate news, executive appointments, earnings calls, and financial reports are hosted exclusively at [nvidianews.nvidia.com](https://nvidianews.nvidia.com/).
 `,
 };
 

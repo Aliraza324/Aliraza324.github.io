@@ -14,8 +14,7 @@ export const post15: Article = {
   publishedAt: '2026-12-01T08:00:00Z',
   updatedAt: '2026-12-01T11:15:00Z',
   featuredImage: '/images/iaas-vs-paas-vs-saas-hero.jpg',
-  imageAlt:
-    'Minimalist isometric illustration comparing IaaS raw server hardware, PaaS managed application platforms, and SaaS browser software',
+  imageAlt: 'Isometric diagram comparing IaaS servers, PaaS app platforms, and SaaS web apps',
   readingTime: 9,
   seoTitle: 'IaaS vs PaaS vs SaaS Explained (2026): Real Prices | Readora',
   seoDescription:
@@ -226,7 +225,7 @@ Here is what putting one Next.js app online involves under each model — a walk
 5. Install and configure Nginx or Caddy as a reverse proxy, point your domain at the server, and set up HTTPS (for example with Let's Encrypt) — including renewal.
 6. Set up backups and some way of knowing when the site goes down.
 
-![Illustrative IaaS provisioning schematic showing DigitalOcean Basic Droplet $6/month configuration and the six SSH setup steps you manage yourself](/images/iaas-droplet-setup-diagram.svg "Illustrative IaaS setup overview: a $6/month DigitalOcean Droplet (1 GB RAM) provides the virtual machine, while OS patching, firewall rules, PM2, Nginx, HTTPS, and backups remain your responsibility.")
+![DigitalOcean $6/month Basic Droplet IaaS setup and six SSH management steps](/images/iaas-droplet-setup-diagram.svg "Illustrative IaaS setup overview: a $6/month DigitalOcean Droplet (1 GB RAM) provides the virtual machine, while OS patching, firewall rules, PM2, Nginx, HTTPS, and backups remain your responsibility.")
 
 ### On a PaaS (Render, as the example), the platform does most of that list:
 
@@ -235,7 +234,7 @@ Here is what putting one Next.js app online involves under each model — a walk
 3. Click deploy. The platform builds the app, runs it, gives it a URL, and handles HTTPS and restarts.
 4. Attach your custom domain; DNS and certificates are guided.
 
-![Illustrative PaaS deployment schematic showing Render Starter Web Service $7/month inputs versus platform-managed OS, builds, restarts, and TLS](/images/paas-render-deploy-diagram.svg "Illustrative PaaS deployment workflow on Render ($7/month Starter): connect your repository, specify build and start commands, and let the platform manage OS updates, TLS certificates, and automatic restarts.")
+![Render $7/month Starter PaaS inputs versus automated OS, builds, restarts, and TLS](/images/paas-render-deploy-diagram.svg "Illustrative PaaS deployment workflow on Render ($7/month Starter): connect your repository, specify build and start commands, and let the platform manage OS updates, TLS certificates, and automatic restarts.")
 
 Everything on the first list between "create the server" and "the app is live" — patching, proxying, certificates, process management — is what the PaaS fee pays to remove. One route buys computing; the other buys back your time.
 
@@ -261,7 +260,7 @@ Answer in order; stop at the first clear yes.
 4. **Is your team's scarcest resource development time rather than cash?** → **Yes: PaaS.** The small premium over IaaS buys back hours every month.
 5. **Still unsure?** → **Start with PaaS + SaaS:** PaaS for your own product and SaaS for everything standard. Move to IaaS later only when a specific requirement forces it. Starting with maximum control "just in case" is how small teams drown in server chores.
 
-![Vertical five-question decision flowchart guiding readers from Yes/No questions to SaaS, IaaS, Serverless, PaaS, or PaaS plus SaaS](/images/iaas-paas-saas-decision-flowchart.svg "5-question cloud model decision flowchart: answer sequentially from top to bottom and stop at your first clear Yes.")
+![Five-question decision flowchart guiding readers to SaaS, IaaS, Serverless, or PaaS](/images/iaas-paas-saas-decision-flowchart.svg "5-question cloud model decision flowchart: answer sequentially from top to bottom and stop at your first clear Yes.")
 
 ---
 

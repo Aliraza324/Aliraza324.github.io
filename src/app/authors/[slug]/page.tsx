@@ -29,6 +29,10 @@ export async function generateMetadata({ params }: AuthorPageProps): Promise<Met
     return { title: 'Author Not Found' };
   }
 
+  const avatarUrl = author.avatar.startsWith('http')
+    ? author.avatar
+    : `${siteConfig.url}${author.avatar}`;
+
   return {
     title: `${author.name} — ${author.role}`,
     description: author.bio,
@@ -40,15 +44,25 @@ export async function generateMetadata({ params }: AuthorPageProps): Promise<Met
       },
     },
     openGraph: {
+      type: 'profile',
+      url: `https://readora.me/authors/${author.slug}`,
       title: `${author.name} — Readora Editorial`,
       description: author.bio,
+      siteName: 'Readora',
       images: [
         {
-          url: author.avatar.startsWith('http')
-            ? author.avatar
-            : `${siteConfig.url}${author.avatar}`,
+          url: avatarUrl,
+          width: 400,
+          height: 400,
+          alt: author.name,
         },
       ],
+    },
+    twitter: {
+      card: 'summary',
+      title: `${author.name} — Readora Editorial`,
+      description: author.bio,
+      images: [avatarUrl],
     },
   };
 }

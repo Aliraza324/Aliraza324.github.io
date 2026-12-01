@@ -22,10 +22,10 @@ export const post14: Article = {
   author: authors[1], // Elena Vance (Senior Technology Essayist & Policy Analyst)
   publishedAt: '2026-11-23T10:00:00Z',
   updatedAt: '2026-11-23T10:00:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=80',
-  imageAlt: 'U.S. Supreme Court and federal justice building facade representing Department of Justice prosecutorial authority and congressional oversight powers',
+  featuredImage: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=70',
+  imageAlt: 'U.S. Supreme Court facade representing federal DOJ authority and congressional oversight',
   readingTime: 9,
-  seoTitle: 'U.S. Attorney Texas Warns Lawmakers on Trump Probes | Readora',
+  seoTitle: 'U.S. Attorney Texas Warns Lawmakers | Readora',
   seoDescription:
     'Texas U.S. Attorney Aaron Reitz warns Democratic lawmakers over Trump probes: analyzing the civil rights claims and constitutional fallout.',
   canonicalUrl: 'https://readora.me/blog/us-attorney-texas-warns-democratic-lawmakers-trump-associates',
@@ -38,7 +38,7 @@ export const post14: Article = {
     description:
       'CBS News Texas Political Reporter Jack Fink sits down with U.S. Attorney Aaron Reitz to discuss his preliminary inquiry into congressional oversight rhetoric and the resulting ethics pushback.',
     embedUrl: 'https://www.youtube-nocookie.com/embed/FwFhVv61hJc',
-    thumbnailUrl: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=80',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=70',
     uploadDate: '2026-11-22T18:00:00Z',
   },
   sources: [

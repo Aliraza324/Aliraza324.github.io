@@ -11,6 +11,22 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://readora.me/privacy-policy',
   },
+  openGraph: {
+    type: 'website',
+    url: 'https://readora.me/privacy-policy',
+    title: 'Privacy Policy & Data Protection | Readora',
+    description:
+      'Readora’s comprehensive privacy policy detailing our data practices, cookie disclosures, advertising technologies, and international privacy rights.',
+    siteName: 'Readora',
+    images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: 'Readora Privacy Policy' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Privacy Policy & Data Protection | Readora',
+    description:
+      'Readora’s comprehensive privacy policy detailing our data practices, cookie disclosures, advertising technologies, and international privacy rights.',
+    images: ['https://readora.me/images/og-default.jpg'],
+  },
 };
 
 export default function PrivacyPolicyPage() {

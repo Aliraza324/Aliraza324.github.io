@@ -11,7 +11,7 @@ import { siteConfig } from '@/data/siteConfig';
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name}: ${siteConfig.tagline}`,
+    default: `${siteConfig.name}: AI, Web Dev & Cybersecurity Guides`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: siteConfig.url,
-    title: `${siteConfig.name}: ${siteConfig.tagline}`,
+    title: `${siteConfig.name}: AI, Web Dev & Cybersecurity Guides`,
     description: siteConfig.description,
     siteName: siteConfig.name,
     images: [
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${siteConfig.name} — ${siteConfig.tagline}`,
+    title: `${siteConfig.name}: AI, Web Dev & Cybersecurity Guides`,
     description: siteConfig.description,
     creator: siteConfig.twitterHandle,
     images: [siteConfig.ogImage],

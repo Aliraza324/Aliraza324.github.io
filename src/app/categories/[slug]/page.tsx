@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
   }
 
   return {
-    title: `${category.name} — Articles & Analysis`,
+    title: `${category.name} Guides`,
     description: category.description,
     alternates: {
       canonical: `https://readora.me/categories/${category.slug}`,
@@ -35,6 +35,20 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
         en: `https://readora.me/categories/${category.slug}`,
         'x-default': `https://readora.me/categories/${category.slug}`,
       },
+    },
+    openGraph: {
+      type: 'website',
+      url: `https://readora.me/categories/${category.slug}`,
+      title: `${category.name} Guides | Readora`,
+      description: category.description,
+      siteName: 'Readora',
+      images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: category.name }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${category.name} Guides | Readora`,
+      description: category.description,
+      images: ['https://readora.me/images/og-default.jpg'],
     },
   };
 }
@@ -76,9 +90,12 @@ export default function CategoryPage({ params }: CategoryPageProps) {
       {/* Articles Grid */}
       <section>
         <div className="flex items-center justify-between pb-4 mb-8 border-b border-ink-border">
+          <h2 className="font-serif font-bold text-xl text-ink-heading">
+            Published Dispatches
+          </h2>
           <div className="flex items-center gap-2 text-xs font-mono text-ink-muted">
             <BookOpen className="w-3.5 h-3.5" />
-            <span>Showing {articles.length} published dispatches</span>
+            <span>Showing {articles.length} articles</span>
           </div>
         </div>
 

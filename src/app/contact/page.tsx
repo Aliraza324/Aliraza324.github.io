@@ -64,6 +64,9 @@ export default function ContactPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
         {/* Contact Form (7 cols) */}
         <div className="lg:col-span-7 bg-white border border-ink-border rounded-xl p-6 sm:p-8 shadow-sm">
+          <h2 className="font-serif font-bold text-xl sm:text-2xl text-ink-heading mb-5">
+            Send an Editorial Inquiry
+          </h2>
           {status === 'success' ? (
             <div className="py-12 text-center">
               <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto mb-4" />

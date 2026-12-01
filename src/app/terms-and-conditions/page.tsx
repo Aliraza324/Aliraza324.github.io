@@ -11,6 +11,22 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://readora.me/terms-and-conditions',
   },
+  openGraph: {
+    type: 'website',
+    url: 'https://readora.me/terms-and-conditions',
+    title: 'Terms and Conditions — User Agreement | Readora',
+    description:
+      'Readora’s terms and conditions outlining usage rights, intellectual property ownership, and user responsibilities.',
+    siteName: 'Readora',
+    images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: 'Readora Terms and Conditions' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Terms and Conditions — User Agreement | Readora',
+    description:
+      'Readora’s terms and conditions outlining usage rights, intellectual property ownership, and user responsibilities.',
+    images: ['https://readora.me/images/og-default.jpg'],
+  },
 };
 
 export default function TermsPage() {

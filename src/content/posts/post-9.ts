@@ -13,7 +13,7 @@ export const post9: Article = {
   author: authors[2], // Marcus Chen
   publishedAt: '2026-10-19T14:20:00Z',
   updatedAt: '2026-10-20T10:15:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&q=80',
+  featuredImage: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=70',
   imageAlt: 'Padlock icon illuminating a computer keyboard signifying personal data defense and privacy',
   readingTime: 8,
   seoTitle: 'Essential Cybersecurity Practices for 2026 | Readora',

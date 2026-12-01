@@ -43,6 +43,7 @@ export const Header: React.FC = () => {
               aria-label="Search and Browse Articles"
             >
               <Search className="w-5 h-5" />
+              <span className="sr-only">Search and Browse Articles</span>
             </Link>
 
             <Link
@@ -52,6 +53,7 @@ export const Header: React.FC = () => {
               aria-label="RSS Feed"
             >
               <Rss className="w-4 h-4" />
+              <span className="sr-only">RSS Feed</span>
             </Link>
 
             <Link

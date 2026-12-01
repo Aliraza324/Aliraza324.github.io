@@ -13,6 +13,22 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://readora.me/about',
   },
+  openGraph: {
+    type: 'website',
+    url: 'https://readora.me/about',
+    title: 'About Us — Editorial Mission & Standards | Readora',
+    description:
+      'Discover Readora’s editorial mission, our independent research principles, and the team behind our technical publications.',
+    siteName: 'Readora',
+    images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: 'About Readora' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'About Us — Editorial Mission & Standards | Readora',
+    description:
+      'Discover Readora’s editorial mission, our independent research principles, and the team behind our technical publications.',
+    images: ['https://readora.me/images/og-default.jpg'],
+  },
 };
 
 export default function AboutPage() {
@@ -37,7 +53,7 @@ export default function AboutPage() {
       {/* Featured Editorial Photography */}
       <div className="relative aspect-[16/9] rounded-xl overflow-hidden mb-12 border border-ink-border bg-paper-100 shadow-sm">
         <Image
-          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80"
+          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=70"
           alt="Modern architectural editorial workspace emphasizing clarity and focus"
           fill
           priority

@@ -13,6 +13,22 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://readora.me/categories',
   },
+  openGraph: {
+    type: 'website',
+    url: 'https://readora.me/categories',
+    title: 'Editorial Categories & Topics Index | Readora',
+    description:
+      'Explore Readora’s specialized coverage topics: AI, Web Development, Productivity, Cybersecurity, and Online Business.',
+    siteName: 'Readora',
+    images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: 'Readora Editorial Categories' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Editorial Categories & Topics Index | Readora',
+    description:
+      'Explore Readora’s specialized coverage topics: AI, Web Development, Productivity, Cybersecurity, and Online Business.',
+    images: ['https://readora.me/images/og-default.jpg'],
+  },
 };
 
 export default function CategoriesIndexPage() {

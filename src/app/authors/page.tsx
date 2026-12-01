@@ -14,6 +14,22 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://readora.me/authors',
   },
+  openGraph: {
+    type: 'website',
+    url: 'https://readora.me/authors',
+    title: 'Editorial Staff & Contributing Authors | Readora',
+    description:
+      'Meet the engineers, cybersecurity specialists, and technology journalists authoring Readora’s technical publications.',
+    siteName: 'Readora',
+    images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: 'Readora Authors' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Editorial Staff & Contributing Authors | Readora',
+    description:
+      'Meet the engineers, cybersecurity specialists, and technology journalists authoring Readora’s technical publications.',
+    images: ['https://readora.me/images/og-default.jpg'],
+  },
 };
 
 export default function AuthorsIndexPage() {

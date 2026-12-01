@@ -19,6 +19,7 @@ export const AuthorBio: React.FC<{ author: Author }> = ({ author }) => {
             sizes="80px"
             className="object-cover"
           />
+          <span className="sr-only">{author.name}</span>
         </Link>
 
         <div className="flex-1">

@@ -16,6 +16,22 @@ export const metadata: Metadata = {
       'x-default': 'https://readora.me/blog',
     },
   },
+  openGraph: {
+    type: 'website',
+    url: 'https://readora.me/blog',
+    title: 'All Articles & Editorial Essays | Readora',
+    description:
+      'Browse all published articles, technical research guides, and analysis across AI, web development, cybersecurity, and digital business.',
+    siteName: 'Readora',
+    images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: 'Readora Articles Archive' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'All Articles & Editorial Essays | Readora',
+    description:
+      'Browse all published articles, technical research guides, and analysis across AI, web development, cybersecurity, and digital business.',
+    images: ['https://readora.me/images/og-default.jpg'],
+  },
 };
 
 export default function BlogPage() {
@@ -48,7 +64,12 @@ export default function BlogPage() {
       </div>
 
       {/* Interactive Blog Listing Component */}
-      <BlogListingView initialArticles={allArticles} categories={categories} />
+      <section aria-labelledby="archive-heading">
+        <h2 id="archive-heading" className="sr-only">
+          Published Technical Articles &amp; Guides
+        </h2>
+        <BlogListingView initialArticles={allArticles} categories={categories} />
+      </section>
 
       {/* Editorial Methodology & Research Standards */}
       <div className="mt-16 pt-12 border-t border-ink-border max-w-4xl">

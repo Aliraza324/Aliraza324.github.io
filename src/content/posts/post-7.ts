@@ -13,7 +13,7 @@ export const post7: Article = {
   author: authors[0], // Ali Raza
   publishedAt: '2026-10-27T11:00:00Z',
   updatedAt: '2026-10-28T09:30:00Z',
-  featuredImage: 'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1600&q=80',
+  featuredImage: 'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1200&q=70',
   imageAlt: 'Data analytics graph and high-performance server metrics on a glowing monitor screen',
   readingTime: 9,
   seoTitle: 'Website Performance & Core Web Vitals Guide | Readora',

@@ -11,6 +11,22 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://readora.me/editorial-policy',
   },
+  openGraph: {
+    type: 'website',
+    url: 'https://readora.me/editorial-policy',
+    title: 'Editorial Policy, AI Disclosure & Corrections | Readora',
+    description:
+      'Readora’s journalistic code of ethics, AI disclosure guidelines, fact-checking methodology, and corrections process.',
+    siteName: 'Readora',
+    images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: 'Readora Editorial Policy' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Editorial Policy, AI Disclosure & Corrections | Readora',
+    description:
+      'Readora’s journalistic code of ethics, AI disclosure guidelines, fact-checking methodology, and corrections process.',
+    images: ['https://readora.me/images/og-default.jpg'],
+  },
 };
 
 export default function EditorialPolicyPage() {

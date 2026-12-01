@@ -11,6 +11,22 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://readora.me/disclaimer',
   },
+  openGraph: {
+    type: 'website',
+    url: 'https://readora.me/disclaimer',
+    title: 'Disclaimer & Professional Disclosures | Readora',
+    description:
+      'Readora’s editorial disclaimer outlining technical liability limits, advertising disclosures, and informational guidance.',
+    siteName: 'Readora',
+    images: [{ url: 'https://readora.me/images/og-default.jpg', width: 1200, height: 630, alt: 'Readora Disclaimer' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Disclaimer & Professional Disclosures | Readora',
+    description:
+      'Readora’s editorial disclaimer outlining technical liability limits, advertising disclosures, and informational guidance.',
+    images: ['https://readora.me/images/og-default.jpg'],
+  },
 };
 
 export default function DisclaimerPage() {
