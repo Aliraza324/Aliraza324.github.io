@@ -14,6 +14,7 @@ import { post12 } from './post-12';
 import { post13 } from './post-13';
 import { post14 } from './post-14';
 import { post15 } from './post-15';
+import { post16 } from './post-16';
 
 export const allPosts: Article[] = [
   post1,
@@ -31,6 +32,7 @@ export const allPosts: Article[] = [
   post13,
   post14,
   post15,
+  post16,
 ];
 
 // Helper functions for content retrieval

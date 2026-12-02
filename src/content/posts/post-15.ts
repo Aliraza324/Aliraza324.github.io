@@ -26,8 +26,8 @@ export const post15: Article = {
   editorsPick: true,
   sources: [
     {
-      title: 'DigitalOcean Droplets Pricing — Basic Virtual Machines',
-      url: 'https://www.digitalocean.com/pricing/droplets',
+      title: 'DigitalOcean Pricing — Virtual Machines & Cloud Infrastructure',
+      url: 'https://www.digitalocean.com/pricing',
       publisher: 'DigitalOcean',
       year: 2026,
     },
@@ -44,9 +44,9 @@ export const post15: Article = {
       year: 2026,
     },
     {
-      title: 'Shared Responsibility Model in Cloud Computing',
-      url: 'https://aws.amazon.com/compliance/shared-responsibility-model/',
-      publisher: 'Amazon Web Services',
+      title: 'The NIST Definition of Cloud Computing (SP 800-145)',
+      url: 'https://csrc.nist.gov/pubs/sp/800/145/final',
+      publisher: 'National Institute of Standards and Technology',
       year: 2026,
     },
     {

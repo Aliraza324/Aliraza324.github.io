@@ -26,9 +26,9 @@ export const post10: Article = {
   editorsPick: true,
   sources: [
     {
-      title: 'Zero-Click Search Study: Nearly 60% of Google Searches End Without a Click',
+      title: 'Zero-Click Search Study (SparkToro & Datos)',
       url: 'https://sparktoro.com',
-      publisher: 'SparkToro & Datos',
+      publisher: 'SparkToro',
       year: 2025,
     },
     {
@@ -38,9 +38,15 @@ export const post10: Article = {
       year: 2025,
     },
     {
-      title: 'AI Overviews Study: Query Trigger Rates and SERP Distribution',
+      title: 'Zero-Click Search & AI Overviews Research',
       url: 'https://www.semrush.com',
-      publisher: 'Semrush Research',
+      publisher: 'Semrush',
+      year: 2026,
+    },
+    {
+      title: 'HubSpot Blog — SEO & Content Discovery Trends',
+      url: 'https://blog.hubspot.com',
+      publisher: 'HubSpot',
       year: 2026,
     },
     {
@@ -48,12 +54,6 @@ export const post10: Article = {
       url: 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content',
       publisher: 'Google Search Central',
       year: 2026,
-    },
-    {
-      title: 'The Semantic Knowledge Graph: Moving Beyond String Matching to Entity Relationships',
-      url: 'https://www.w3.org/standards/semanticweb/',
-      publisher: 'World Wide Web Consortium',
-      year: 2025,
     },
   ],
   tableOfContents: [

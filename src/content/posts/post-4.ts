@@ -26,34 +26,34 @@ export const post4: Article = {
   editorsPick: true,
   sources: [
     {
-      title: 'WinterCG: Web-interoperable Runtimes Community Group Standards',
-      url: 'https://wintercg.org',
-      publisher: 'W3C Community Group',
-      year: 2026,
-    },
-    {
-      title: 'HTTP Archive Web Almanac: State of JavaScript and Web Performance',
-      url: 'https://almanac.httparchive.org',
-      publisher: 'HTTP Archive',
-      year: 2026,
-    },
-    {
-      title: 'Stack Overflow Annual Developer Survey — Technology Adoption Trends',
-      url: 'https://survey.stackoverflow.co',
-      publisher: 'Stack Overflow',
-      year: 2026,
-    },
-    {
-      title: 'State of JS Survey — Frameworks, Runtimes, and Build Tooling',
+      title: 'State of JavaScript Survey',
       url: 'https://stateofjs.com',
       publisher: 'Devographics',
       year: 2025,
     },
     {
-      title: 'Architectural Patterns for Zero-Hydration Client Frameworks',
-      url: 'https://www.acm.org',
-      publisher: 'ACM Queue Software Engineering',
+      title: 'Stack Overflow Annual Developer Survey',
+      url: 'https://survey.stackoverflow.co',
+      publisher: 'Stack Overflow',
       year: 2025,
+    },
+    {
+      title: 'The State of Developer Ecosystem 2025',
+      url: 'https://www.jetbrains.com/lp/devecosystem-2025/',
+      publisher: 'JetBrains',
+      year: 2025,
+    },
+    {
+      title: 'Web Vitals Official Engineering Documentation',
+      url: 'https://web.dev/articles/vitals',
+      publisher: 'Google Chrome Developers',
+      year: 2026,
+    },
+    {
+      title: 'WinterCG: Web-interoperable Runtimes Standards',
+      url: 'https://wintercg.org',
+      publisher: 'W3C Community Group',
+      year: 2026,
     },
   ],
   tableOfContents: [

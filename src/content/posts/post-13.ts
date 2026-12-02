@@ -26,27 +26,27 @@ export const post13: Article = {
   editorsPick: true,
   sources: [
     {
-      title: 'NIST Special Publication 800-145: The NIST Definition of Cloud Computing',
-      url: 'https://csrc.nist.gov/publications/detail/sp/800-145/final',
+      title: 'The NIST Definition of Cloud Computing (SP 800-145)',
+      url: 'https://csrc.nist.gov/pubs/sp/800/145/final',
       publisher: 'National Institute of Standards and Technology',
       year: 2026,
     },
     {
-      title: 'AWS Cloud Computing Concepts & Global Infrastructure Architecture',
-      url: 'https://aws.amazon.com/what-is-cloud-computing/',
-      publisher: 'Amazon Web Services',
-      year: 2026,
-    },
-    {
-      title: 'Google Cloud Architecture Framework: Infrastructure and Security Fundamentals',
-      url: 'https://cloud.google.com/learn/what-is-cloud-computing',
-      publisher: 'Google Cloud Documentation',
-      year: 2026,
-    },
-    {
-      title: 'Microsoft Azure Cloud Computing Dictionary & Shared Responsibility Model',
-      url: 'https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-computing',
+      title: 'What is cloud computing?',
+      url: 'https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/',
       publisher: 'Microsoft Learn',
+      year: 2026,
+    },
+    {
+      title: 'What is the cloud?',
+      url: 'https://www.cloudflare.com/learning/cloud/what-is-the-cloud/',
+      publisher: 'Cloudflare Learning Center',
+      year: 2026,
+    },
+    {
+      title: 'What Is Cloud Computing?',
+      url: 'https://www.oracle.com/cloud/what-is-cloud-computing/',
+      publisher: 'Oracle Cloud',
       year: 2026,
     },
   ],
@@ -186,7 +186,7 @@ Users do not need to install software binaries, configure local environments, or
 **Who should use it?**
 SaaS is designed for consumers, students, freelance professionals, and businesses that need immediate, zero-maintenance access to digital productivity tools.
 
-Confused about which model to pick? Our [IaaS vs PaaS vs SaaS comparison](/blog/iaas-vs-paas-vs-saas) breaks down all three with real prices — a \$6 VPS vs a \$7 managed platform vs \$7-per-user software — and a 5-question flow to help you choose.
+If you want the three models compared side by side — with real prices and a simple way to choose — see our [IaaS vs PaaS vs SaaS comparison](/blog/iaas-vs-paas-vs-saas).
 
 ---
 

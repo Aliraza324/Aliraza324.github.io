@@ -26,21 +26,27 @@ export const post12: Article = {
   editorsPick: false,
   sources: [
     {
-      title: 'Google Trends: United States 24-Hour Trending Telemetry (November 8–9, 2026)',
+      title: 'Google Trends — United States Trending Search Telemetry',
       url: 'https://trends.google.com',
-      publisher: 'Google Trends Data Team',
+      publisher: 'Google Trends',
       year: 2026,
     },
     {
-      title: 'Nvidia Corporation Official Investor Relations & Executive Governance',
-      url: 'https://www.nvidia.com/en-us/',
-      publisher: 'Nvidia Newsroom',
+      title: 'Nvidia Newsroom — Official Corporate Announcements',
+      url: 'https://nvidianews.nvidia.com',
+      publisher: 'Nvidia Corporation',
       year: 2026,
     },
     {
-      title: 'Algorithmic Information Cascades and Executive Reputation Attack Vectors',
-      url: 'https://readora.me/blog/how-to-build-a-secure-online-presence',
-      publisher: 'Readora Intelligence Lab',
+      title: 'Nvidia Investor Relations — Executive Governance & Filings',
+      url: 'https://www.nvidia.com/en-us/about-nvidia/investor-relations/',
+      publisher: 'Nvidia Corporation',
+      year: 2026,
+    },
+    {
+      title: 'SEC EDGAR — Corporate Filings Database',
+      url: 'https://www.sec.gov/edgar',
+      publisher: 'U.S. Securities and Exchange Commission',
       year: 2026,
     },
   ],
@@ -54,24 +60,34 @@ export const post12: Article = {
   ],
   faqs: [
     {
-      question: 'What triggered the 500K+ search surge for Nvidia on November 8–9, 2026?',
+      question: 'Why did "Nvidia" get 500,000 searches in one day?',
       answer:
-        'The search explosion was ignited by an unusual convergence: standard investor interest in NVDA stock and premarket pricing merged with a viral social media rumor cascade alleging fabricated personal controversies regarding CEO Jensen Huang.',
+        'A confluence of high market interest in NVDA stock movements and a viral social media rumour campaign involving CEO Jensen Huang created a dual wave of financial and curiosity-driven search queries on November 8–9, 2026.',
     },
     {
-      question: 'Is there any factual basis to the rumors about Jensen Huang?',
+      question: 'Is there any factual basis to the rumours about Jensen Huang?',
       answer:
-        'No. Verifiable corporate filings and biographical records show that Jensen Huang has been married to Lori Mills Huang for over 30 years and has two adult children (Spencer and Madison) who hold legitimate tech roles. Claims involving corporate espionage or foreign intelligence honeypots are unverified internet fabrications.',
+        'No. Verifiable corporate filings and biographical records show Jensen Huang has been married to Lori Mills Huang for over 30 years, and the couple has two adult children (Spencer and Madison). Claims involving corporate espionage or foreign-intelligence "honeypots" are unverified internet fabrications with no substantiation in SEC filings or reputable newsrooms.',
+    },
+    {
+      question: 'Who is Lori Mills Huang?',
+      answer:
+        'Lori Mills Huang is Jensen Huang\'s wife. They met while studying electrical engineering at Oregon State University in the early 1980s and have been married for over three decades, leading the Jen-Hsun & Lori Huang Foundation for educational and medical philanthropy.',
     },
     {
       question: 'Did the viral queries impact NVDA stock performance?',
       answer:
-        'Institutional capital primarily trades on semiconductor earnings, datacenter guidance, and Blackwell GPU shipments. While retail query spikes drove search volume, institutional order books remained anchored to macro fundamentals and official Nvidia Newsroom releases.',
+        'Institutional capital primarily trades on semiconductor earnings, datacenter guidance and Blackwell GPU shipments. While retail query spikes drove search volume, institutional order books remained anchored to macro fundamentals and official Nvidia Newsroom releases.',
     },
     {
-      question: 'How do search algorithms handle sudden executive rumor storms?',
+      question: 'Where can I verify official Nvidia corporate announcements?',
       answer:
-        'Search engines algorithmically cluster related queries based on co-occurrence in social feeds and search boxes. When thousands of users search sensationalist terms simultaneously, search engines populate autocomplete and trending modules before fact-checking articles can index.',
+        'All verified corporate news, executive appointments, earnings and financial reports are published through the Nvidia Newsroom (nvidianews.nvidia.com) and SEC Form 8-K filings on EDGAR.',
+    },
+    {
+      question: 'How do search algorithms handle sudden executive rumour storms?',
+      answer:
+        'Search engines algorithmically cluster related queries based on co-occurrence in social feeds and search boxes. When thousands of users search sensationalist terms simultaneously, search engines populate autocomplete and trending modules before fact-checking articles can be indexed — which is why trending queries should never be treated as factual evidence.',
     },
   ],
   content: `
